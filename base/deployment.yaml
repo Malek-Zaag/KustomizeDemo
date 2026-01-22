@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: mywebapp
+  name: mywebapp-deployment
   namespace: default
   labels:
     app: mywebapp

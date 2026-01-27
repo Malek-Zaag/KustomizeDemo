@@ -10,16 +10,19 @@ spec:
   selector:
     matchLabels:
       app: mywebapp
+      tier: frontend
   template:
     metadata:
       labels:
         app: mywebapp
+        tier: frontend
     spec: # Pod spec
       containers:
       - name: mycontainer
-        image: "devopsjourney1/mywebapp:latest"
+        image: "my-sample-app:latest"
+        imagePullPolicy: Never
         ports:
-        - containerPort: 80
+        - containerPort: 8080
         envFrom:
         - configMapRef:
             name: mykustom-map

@@ -1,0 +1,15 @@
+bases:
+- ../../base
+namePrefix: first-demo
+commonLabels:
+  app: my-sample-app
+
+namespace: kustomize
+# transformers:
+#   - |-
+#     apiVersion: builtin
+#     kind: NamespaceTransformer
+#     metadata:
+#       name: notImportantHere
+#       namespace: dev
+#     unsetOnly: true

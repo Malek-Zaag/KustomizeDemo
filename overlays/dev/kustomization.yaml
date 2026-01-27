@@ -13,3 +13,6 @@ namespace: kustomize
 #       name: notImportantHere
 #       namespace: dev
 #     unsetOnly: true
+configMapGenerator:
+- name: mykustom-map
+  env: config.properties

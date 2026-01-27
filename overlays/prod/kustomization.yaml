@@ -1,14 +1,6 @@
 namePrefix: first-demo
 
 namespace: kustomize-prod
-# transformers:
-#   - |-
-#     apiVersion: builtin
-#     kind: NamespaceTransformer
-#     metadata:
-#       name: notImportantHere
-#       namespace: dev
-#     unsetOnly: true
 configMapGenerator:
 - envs:
   - config.properties
